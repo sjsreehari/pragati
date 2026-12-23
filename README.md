@@ -1,84 +1,83 @@
-# PRAGATI
+# Pragati (प्रगति)
 
-![DPR Analysis](https://img.shields.io/badge/DPR%20Analysis-AI%20Platform-blue)
-![ML Accuracy](https://img.shields.io/badge/ML%20Accuracy-91%25-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Python Version](https://img.shields.io/badge/Python-3.11+-green)
-![React](https://img.shields.io/badge/React-18.2.0-61dafb)
-![XGBoost](https://img.shields.io/badge/XGBoost-3.0.5-orange)
+Check a Detailed Project Report (DPR) before the committee does.
 
-**Project Review and Governance AI-based Transparency Interface**
+**Live: LIVE_URL**
 
-An enterprise-grade AI platform for automated Detailed Project Report (DPR) analysis with ML-driven feasibility assessment and governance compliance validation.
+![Pragati's review of a sample report, with a stamp, a list of fixes and page references](docs/screenshot.jpg)
 
-## Core Technologies
+## What it does
 
-| Component | Stack | Purpose |
-|-----------|-------|---------|
-| **ML Engine** | XGBoost 3.0.5 + scikit-learn 1.7.2 | Feasibility classification (91% accuracy) |
-| **NLP Pipeline** | TF-IDF + pandas 2.3.0 | Feature extraction & text vectorization |
-| **Document Processing** | pdfminer.six + pytesseract | PDF parsing & OCR processing |
-| **Backend API** | Flask 2.3.3 | RESTful services & CORS handling |
-| **Frontend** | React 18.2.0 + Chart.js 4.4.0 | Interactive dashboard with real-time viz |
-| **Charts Integration** | react-chartjs-2 3.3.0 | Doughnut, Bar, Line charts for insights |
+- **Reads PDF and Word reports** in the browser. A 213-page report takes a few seconds.
+- **Finds nine expected sections** and marks each as covered, thin, only mentioned or missing.
+- **Shows its evidence.** Every finding links to the page, with the line highlighted.
+- **Lists what to fix**, most important first, including blanks left in a template.
+- **Pulls out the total cost and completion period**, and screens whether the timeline looks realistic.
+- **Prints a clean review** or downloads it as JSON.
 
+## Privacy
 
-## System Architecture
+The report never leaves the device. There is no upload, no server code and no database. The site's Content Security Policy makes the browser refuse connections to any other host.
 
-<img src="./assets/Mermaid%20Chart%20-%20Create%20complex%2C%20visual%20diagrams%20with%20text.%20A%20smarter%20way%20of%20creating%20diagrams.-2025-09-25-105253.png" alt="System Architecture Diagram" width="800">
+## Architecture
 
-
-## Machine Learning Pipeline
-
-### Algorithm Configuration
-```python
-XGBClassifier(
-    n_estimators=300,      # Ensemble size
-    learning_rate=0.1,     # Gradient step size
-    max_depth=6,           # Tree complexity
-    tree_method="gpu_hist", # GPU acceleration
-    predictor="gpu_predictor"
-)
+```mermaid
+flowchart LR
+  F[PDF or .docx] --> R["read.ts<br>pdf.js or mammoth"]
+  R --> L["lines.ts<br>rebuild lines from positions"]
+  L --> V["review.ts<br>headings, sections, figures, blanks"]
+  V --> U[Review sheet]
+  V -->|cost and months| S["screen.ts<br>timeline screen"]
+  S --> U
+  D[model/data.csv] -->|train.py| M[model.json]
+  M --> S
 ```
 
-### Feature Engineering
-- **Text Features**: TF-IDF vectors (5K features, 1-3 grams)
-- **Numerical Features**: Budget analysis, timeline estimation
-- **Domain Features**: MDONER compliance score, technical feasibility
-- **Output**: Probability distributions + confidence scoring (0-100%)
+It is a static Next.js site on Vercel, so every visit is served from the CDN.
 
-### Training Dataset
-- **Size**: 110 DPR entries with ground truth labels
-- **Classes**: Feasible (60%) vs Risky (40%) projects
-- **Domains**: Infrastructure, Healthcare, Education, Tourism, Technology
-- **Geography**: Northeast India (rural + urban projects)
+## The timeline screen
 
-## System Requirements
+A logistic regression on two numbers: the logs of the budget and the timeline.
 
-### Hardware Requirements
-| Component | Minimum | Recommended |
-|-----------|---------|-------------|
-| **CPU** | 2 cores, 2.4 GHz | 4+ cores, 3.0 GHz |
-| **RAM** | 8 GB | 16 GB |
-| **Storage** | 5 GB available space | 10 GB SSD |
-| **GPU** | Not required | NVIDIA CUDA-compatible |
+| Measure | Result |
+| --- | --- |
+| Labelled examples | 110 (66 feasible, 44 risky) |
+| Accuracy, 5-fold cross-validation repeated 20 times | 91.7% ± 5.4 |
+| Always answering "feasible" | 60% |
+| Risky examples caught, leave-one-out | 38 of 44 |
 
-### Software Dependencies
-| Software | Version | Required For |
-|----------|---------|-------------|
-| **Python** | 3.11+ | Backend, AI, Text Processing |
-| **Node.js** | 18+ | Frontend development |
-| **Git** | Latest | Version control |
-| **Visual C++ Build Tools** | Latest | Python package compilation |
+**Read this before trusting it.** The examples are one-line descriptions written for a hackathon, not records of real projects, so these figures say how well the model agrees with its authors, not how well it predicts outcomes. It gives no answer outside ₹2 to ₹500 crore or 3 to 48 months.
 
+The first version used XGBoost on 500 word features. It scored the same, so the simpler model replaced it.
 
+## Limits
 
-### Production Deployment
+- It checks whether a section is present, not whether its contents are right.
+- The checklist and weights are this project's own and are not endorsed by any ministry.
+- Scanned PDFs need OCR first. Reports in languages other than English will score low.
 
-### Production Deployment
-- **CI/CD**: GitHub Actions with auto-approval (75% success threshold)
-- **Monitoring**: Comprehensive logging with performance metrics
-- **Security**: CORS configuration, input validation, sanitization
-- **Scaling**: Multi-worker deployment ready
+## Run it
 
-Built for **Smart India Hackathon 2024** | Transforming governance through AI
+Needs Node 22 or newer.
+
+```bash
+git clone https://github.com/sjsreehari/pragati.git
+cd pragati
+npm install
+npm run dev
+```
+
+`npm test` includes a check against a real 44-page document. To retrain the model:
+
+```bash
+pip install pandas scikit-learn
+python model/train.py
+```
+
+## Version 1
+
+The Smart India Hackathon version, with a Flask API and a React dashboard, is still in the history [at commit 650b44e](https://github.com/sjsreehari/pragati/tree/650b44e).
+
+## Credits
+
+Built by [Sreehari S J](https://github.com/sjsreehari) and Abhay. The sample report is the public model DPR for the National e-Vidhan Application. Licensed under [MIT](LICENSE).

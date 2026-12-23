@@ -1,0 +1,691 @@
+{
+ "intercept": 11.145,
+ "logBudget": 2.3216,
+ "logMonths": -7.0538,
+ "range": {
+  "budget": [
+   2.0,
+   500.0
+  ],
+  "months": [
+   3.0,
+   48.0
+  ]
+ },
+ "evaluation": {
+  "examples": 110,
+  "accuracy": 0.917,
+  "spread": 0.054,
+  "alwaysFeasible": 0.6,
+  "riskyCaught": [
+   38,
+   44
+  ],
+  "feasiblePassed": [
+   63,
+   66
+  ]
+ },
+ "examples": [
+  {
+   "name": "Bridge construction of 2 km over Brahmaputra tributary",
+   "budget": 5.0,
+   "months": 4.0,
+   "risky": true
+  },
+  {
+   "name": "Hospital project with 200 beds in Shillong",
+   "budget": 90.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Tourism center at Majuli Island",
+   "budget": 10.0,
+   "months": 6.0,
+   "risky": false
+  },
+  {
+   "name": "Road expansion of 50 km in Arunachal hills",
+   "budget": 8.0,
+   "months": 5.0,
+   "risky": true
+  },
+  {
+   "name": "School building with 20 classrooms in Manipur",
+   "budget": 15.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge over hilly terrain in Nagaland, 5 km long",
+   "budget": 12.0,
+   "months": 6.0,
+   "risky": true
+  },
+  {
+   "name": "Healthcare clinic for rural Assam",
+   "budget": 5.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Railway overpass in Tripura",
+   "budget": 200.0,
+   "months": 36.0,
+   "risky": false
+  },
+  {
+   "name": "Tourist lodge in Kaziranga forest",
+   "budget": 5.0,
+   "months": 6.0,
+   "risky": true
+  },
+  {
+   "name": "Water treatment plant in Guwahati",
+   "budget": 25.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge construction over river in Meghalaya, 3 km",
+   "budget": 7.0,
+   "months": 4.0,
+   "risky": true
+  },
+  {
+   "name": "Community hall in Imphal",
+   "budget": 3.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Highway extension in Mizoram, 30 km",
+   "budget": 15.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Solar power plant in Agartala",
+   "budget": 50.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge over wetland in Assam, 1 km",
+   "budget": 3.0,
+   "months": 3.0,
+   "risky": true
+  },
+  {
+   "name": "Government office building in Aizawl",
+   "budget": 20.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Market complex in Kohima",
+   "budget": 8.0,
+   "months": 8.0,
+   "risky": false
+  },
+  {
+   "name": "Rural electrification project in Manipur",
+   "budget": 12.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge across major river in Assam, 8 km",
+   "budget": 15.0,
+   "months": 6.0,
+   "risky": true
+  },
+  {
+   "name": "Sports complex in Itanagar",
+   "budget": 30.0,
+   "months": 20.0,
+   "risky": false
+  },
+  {
+   "name": "Hospital with 50 beds in Aizawl",
+   "budget": 8.0,
+   "months": 8.0,
+   "risky": true
+  },
+  {
+   "name": "Water supply scheme for 10 villages in Meghalaya",
+   "budget": 30.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge project across flood-prone river in Assam",
+   "budget": 50.0,
+   "months": 30.0,
+   "risky": false
+  },
+  {
+   "name": "IT park development in Guwahati",
+   "budget": 20.0,
+   "months": 10.0,
+   "risky": true
+  },
+  {
+   "name": "Skill development center in Sikkim",
+   "budget": 7.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Hospital with 1000 beds in Nagaland",
+   "budget": 25.0,
+   "months": 10.0,
+   "risky": true
+  },
+  {
+   "name": "Highway project of 120 km in Manipur",
+   "budget": 500.0,
+   "months": 48.0,
+   "risky": false
+  },
+  {
+   "name": "Tourism river cruise facility in Assam",
+   "budget": 3.0,
+   "months": 4.0,
+   "risky": true
+  },
+  {
+   "name": "Community hall in rural Mizoram",
+   "budget": 2.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Dam construction in Arunachal",
+   "budget": 50.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Bridge project in flood-prone Dhemaji",
+   "budget": 12.0,
+   "months": 8.0,
+   "risky": true
+  },
+  {
+   "name": "Rural electrification in Nagaland",
+   "budget": 25.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Tourism ropeway project in Sikkim",
+   "budget": 40.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "New airport terminal in Agartala",
+   "budget": 80.0,
+   "months": 8.0,
+   "risky": true
+  },
+  {
+   "name": "Cold storage for farmers in Assam",
+   "budget": 15.0,
+   "months": 20.0,
+   "risky": false
+  },
+  {
+   "name": "Road tunnel in Arunachal (3 km)",
+   "budget": 20.0,
+   "months": 10.0,
+   "risky": true
+  },
+  {
+   "name": "Eco-tourism park in Meghalaya",
+   "budget": 12.0,
+   "months": 14.0,
+   "risky": false
+  },
+  {
+   "name": "Hospital in flood zone of Barpeta",
+   "budget": 12.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Skill training center for bamboo crafts in Tripura",
+   "budget": 5.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Railway bridge over Brahmaputra",
+   "budget": 50.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Community healthcare outreach in Mizoram",
+   "budget": 2.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "New hydro power project in Arunachal (200 MW)",
+   "budget": 100.0,
+   "months": 18.0,
+   "risky": true
+  },
+  {
+   "name": "Tourism homestay development in Nagaland villages",
+   "budget": 6.0,
+   "months": 10.0,
+   "risky": false
+  },
+  {
+   "name": "Highway bridge replacement (steel girder) in Assam",
+   "budget": 15.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Dam in seismic zone of Meghalaya",
+   "budget": 30.0,
+   "months": 15.0,
+   "risky": true
+  },
+  {
+   "name": "Primary school building in Arunachal",
+   "budget": 2.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "IT hub in Shillong",
+   "budget": 10.0,
+   "months": 6.0,
+   "risky": true
+  },
+  {
+   "name": "Public toilets project across 50 villages",
+   "budget": 12.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge across Dibang River (6 km)",
+   "budget": 40.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Tourism cultural center in Manipur",
+   "budget": 8.0,
+   "months": 15.0,
+   "risky": false
+  },
+  {
+   "name": "Hospital staff quarters in Mizoram",
+   "budget": 10.0,
+   "months": 14.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge construction in flood-prone Majuli",
+   "budget": 12.0,
+   "months": 6.0,
+   "risky": true
+  },
+  {
+   "name": "Renewable energy solar park in Assam",
+   "budget": 50.0,
+   "months": 30.0,
+   "risky": false
+  },
+  {
+   "name": "IT-enabled education project in Tripura",
+   "budget": 5.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Tunnel through fragile Himalayan range in Sikkim",
+   "budget": 25.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Hospital in Guwahati with 300 beds",
+   "budget": 150.0,
+   "months": 30.0,
+   "risky": false
+  },
+  {
+   "name": "Tourist lodge near Kaziranga core area",
+   "budget": 8.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Community drinking water supply in rural Nagaland",
+   "budget": 6.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "IT training academy in Aizawl",
+   "budget": 4.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge construction across Siang River (7 km)",
+   "budget": 20.0,
+   "months": 18.0,
+   "risky": true
+  },
+  {
+   "name": "Eco-lodge in Arunachal",
+   "budget": 5.0,
+   "months": 10.0,
+   "risky": false
+  },
+  {
+   "name": "Airport extension in Imphal",
+   "budget": 120.0,
+   "months": 30.0,
+   "risky": false
+  },
+  {
+   "name": "Flood control embankment in Dhemaji",
+   "budget": 25.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Community college in Meghalaya",
+   "budget": 8.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge construction in Silchar",
+   "budget": 10.0,
+   "months": 6.0,
+   "risky": true
+  },
+  {
+   "name": "Skill center for weaving in Assam",
+   "budget": 5.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Multi-specialty hospital in Nagaland",
+   "budget": 200.0,
+   "months": 36.0,
+   "risky": false
+  },
+  {
+   "name": "Hydropower dam in Manipur",
+   "budget": 80.0,
+   "months": 14.0,
+   "risky": true
+  },
+  {
+   "name": "Urban waste management in Guwahati",
+   "budget": 40.0,
+   "months": 20.0,
+   "risky": false
+  },
+  {
+   "name": "High-altitude road in Arunachal (60 km)",
+   "budget": 50.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Public library in Shillong",
+   "budget": 3.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Tourism golf resort in Sikkim",
+   "budget": 30.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Railway track expansion (100 km) in Tripura",
+   "budget": 40.0,
+   "months": 15.0,
+   "risky": true
+  },
+  {
+   "name": "Bridge repair project in Manipur",
+   "budget": 6.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Medical college in Assam",
+   "budget": 250.0,
+   "months": 48.0,
+   "risky": false
+  },
+  {
+   "name": "Tunnel under Brahmaputra",
+   "budget": 30.0,
+   "months": 18.0,
+   "risky": true
+  },
+  {
+   "name": "Renewable hydro-solar hybrid in Arunachal",
+   "budget": 100.0,
+   "months": 30.0,
+   "risky": false
+  },
+  {
+   "name": "Tourism trekking trail in Meghalaya",
+   "budget": 4.0,
+   "months": 10.0,
+   "risky": false
+  },
+  {
+   "name": "Hospital in Sikkim (150 beds)",
+   "budget": 15.0,
+   "months": 8.0,
+   "risky": true
+  },
+  {
+   "name": "Irrigation project in Assam",
+   "budget": 35.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Dam construction without EIA in Arunachal",
+   "budget": 60.0,
+   "months": 18.0,
+   "risky": true
+  },
+  {
+   "name": "Skill development in handicrafts (Nagaland)",
+   "budget": 3.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Eco-park in Tripura",
+   "budget": 8.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Airport project in Shillong",
+   "budget": 70.0,
+   "months": 10.0,
+   "risky": true
+  },
+  {
+   "name": "Community sanitation project in rural Assam",
+   "budget": 5.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge construction in Arunachal (10 km)",
+   "budget": 30.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Tourism resort in Mizoram",
+   "budget": 15.0,
+   "months": 20.0,
+   "risky": false
+  },
+  {
+   "name": "High-speed rail in Assam",
+   "budget": 200.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Public health center in Manipur",
+   "budget": 6.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Flood control canal in Assam",
+   "budget": 20.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Tunnel in Sikkim (8 km)",
+   "budget": 15.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Skill training for youth in Arunachal",
+   "budget": 4.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Hospital extension in Aizawl",
+   "budget": 25.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge in Manipur across Loktak Lake",
+   "budget": 10.0,
+   "months": 8.0,
+   "risky": true
+  },
+  {
+   "name": "Road upgrade (30 km) in Nagaland",
+   "budget": 25.0,
+   "months": 20.0,
+   "risky": false
+  },
+  {
+   "name": "Hydropower project (500 MW) in Arunachal",
+   "budget": 150.0,
+   "months": 20.0,
+   "risky": true
+  },
+  {
+   "name": "Tourism cultural museum in Assam",
+   "budget": 12.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Community hospital in Mizoram",
+   "budget": 20.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge construction in flood-prone Barak Valley",
+   "budget": 12.0,
+   "months": 8.0,
+   "risky": true
+  },
+  {
+   "name": "IT-enabled rural governance in Meghalaya",
+   "budget": 5.0,
+   "months": 12.0,
+   "risky": false
+  },
+  {
+   "name": "Airport runway extension in Nagaland",
+   "budget": 60.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Mega shopping mall in Guwahati",
+   "budget": 30.0,
+   "months": 10.0,
+   "risky": true
+  },
+  {
+   "name": "Community skills university in Tripura",
+   "budget": 40.0,
+   "months": 36.0,
+   "risky": false
+  },
+  {
+   "name": "Tourist huts in forest areas (Assam)",
+   "budget": 3.0,
+   "months": 6.0,
+   "risky": true
+  },
+  {
+   "name": "Water sanitation project in Mizoram",
+   "budget": 10.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Bridge replacement in Nagaland",
+   "budget": 15.0,
+   "months": 24.0,
+   "risky": false
+  },
+  {
+   "name": "Tunnel proposal under fragile mountain in Arunachal",
+   "budget": 25.0,
+   "months": 12.0,
+   "risky": true
+  },
+  {
+   "name": "Hospital facility in Tripura",
+   "budget": 12.0,
+   "months": 18.0,
+   "risky": false
+  },
+  {
+   "name": "Hydropower expansion (100 MW) in Assam",
+   "budget": 70.0,
+   "months": 14.0,
+   "risky": true
+  },
+  {
+   "name": "Community IT labs in Sikkim",
+   "budget": 6.0,
+   "months": 12.0,
+   "risky": false
+  }
+ ]
+}
