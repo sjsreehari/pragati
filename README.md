@@ -1,10 +1,10 @@
-# Pragati (प्रगति)
+# Pragati
 
-Check a Detailed Project Report (DPR) before the committee does.
+Automated first review for Detailed Project Reports (DPRs).
 
 **Live: https://pragati-dpr.vercel.app**
 
-![Pragati's review of a sample report, with a stamp, a list of fixes and page references](docs/screenshot.jpg)
+![Pragati's home page, with a file drop area and a sample review](docs/screenshot.jpg)
 
 ## What it does
 
