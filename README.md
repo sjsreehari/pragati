@@ -2,7 +2,7 @@
 
 Check a Detailed Project Report (DPR) before the committee does.
 
-**Live: LIVE_URL**
+**Live: https://pragati-dpr.vercel.app**
 
 ![Pragati's review of a sample report, with a stamp, a list of fixes and page references](docs/screenshot.jpg)
 
